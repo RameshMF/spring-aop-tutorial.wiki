@@ -1,0 +1,1 @@
+https://www.javaguides.net/2019/06/spring-resttemplate-get-post-put-and-delete-example.html
